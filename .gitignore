@@ -1,0 +1,47 @@
+
+# Java 编译产物
+*.class
+*.jar
+*.war
+
+# Gradle
+.gradle/
+**/build/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 环境变量和敏感配置
+.env
+.env.*
+!.env.example
+
+# 日志
+*.log
+logs/
+
+# Python 缓存（模拟器后续可能使用）
+__pycache__/
+*.pyc
+
+# 临时文件
+*.tmp
+*.bak
+
+# Word 临时锁定文件
+~$*
+
+# 本地数据库连接配置（包含密码）
+industrial_internal/src/main/resources/application.yml
+industrial_internal/src/main/resources/application.properties
+
+industrial_internal/boot-error.txt
