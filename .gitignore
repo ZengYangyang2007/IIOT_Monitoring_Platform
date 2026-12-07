@@ -45,3 +45,6 @@ industrial_internal/src/main/resources/application.yml
 industrial_internal/src/main/resources/application.properties
 
 industrial_internal/boot-error.txt
+
+/原型提示词.txt
+/项目规划书.docx
